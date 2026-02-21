@@ -1,0 +1,99 @@
+.contact-cta {
+    position: relative;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background: var(--color-bg);
+    z-index: 1;
+}
+
+.cta-ambient {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(245, 166, 35, 0.18) 0%, transparent 60%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cta-headline {
+    margin-bottom: var(--space-xl);
+}
+
+.cta-line {
+    overflow: visible;
+}
+
+.cta-line span {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    color: var(--color-text);
+}
+
+.cta-subtext {
+    max-width: 500px;
+    font-size: 1.1rem;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-2xl);
+}
+
+/* Magnetic button */
+.cta-magnetic-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: 20px 48px;
+    border-radius: var(--radius-pill);
+    background: var(--color-primary);
+    color: var(--color-bg);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: box-shadow var(--transition-default);
+    cursor: pointer;
+}
+
+.cta-magnetic-btn:hover {
+    box-shadow: 0 0 40px var(--color-primary-glow), 0 0 80px var(--color-primary-subtle);
+}
+
+.cta-btn-arrow {
+    display: flex;
+    transition: transform var(--transition-fast);
+}
+
+.cta-magnetic-btn:hover .cta-btn-arrow {
+    transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+    .cta-line span {
+        font-size: clamp(2rem, 10vw, 3.5rem);
+    }
+
+    .cta-magnetic-btn {
+        padding: 16px 36px;
+        font-size: 0.9rem;
+    }
+}
